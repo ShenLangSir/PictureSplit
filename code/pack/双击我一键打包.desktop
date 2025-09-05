@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=运行我一键打包
+# 强制在新终端里执行，并且保持 bash 环境
+Exec=gnome-terminal -- bash -c '"$(dirname "%k")/package_develop.sh"; exec bash'
+Icon=utilities-terminal
+Terminal=false
+Name[zh_CN]=双击我一键打包

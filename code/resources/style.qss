@@ -1,0 +1,157 @@
+﻿/* =======================
+   全局字体
+======================= */
+* {
+    font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+    font-size: 12px;
+    color: #eee; /* 控件文字默认浅色 */
+}
+
+/* =======================
+   主窗口 / 空白区域背景
+======================= */
+QWidget {
+    background-color: #2b2b2b; /* 暗灰背景 */
+}
+
+/* =======================
+   QPushButton
+======================= */
+QPushButton {
+    background-color: #3c7a3c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+QPushButton:hover {
+    background-color: #4caf50;
+}
+
+QPushButton:pressed {
+    background-color: #367636;
+}
+
+/* =======================
+   QLabel
+======================= */
+QLabel {
+    color: #eee;
+}
+
+/* =======================
+   QLineEdit
+======================= */
+QLineEdit {
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 4px 6px;
+    background-color: #3a3a3a;
+    color: #eee;
+}
+
+QLineEdit:focus {
+    border: 1px solid #4caf50;
+}
+
+/* =======================
+   QSlider
+======================= */
+QSlider::groove:horizontal {
+    border: 1px solid #444;
+    height: 8px;
+    background: #555;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #4caf50;
+    border: 1px solid #4caf50;
+    width: 16px;
+    margin: -4px 0;
+    border-radius: 8px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: #45a049;
+    border: 1px solid #45a049;
+}
+
+/* =======================
+   QSpinBox / QDoubleSpinBox
+======================= */
+QSpinBox, QDoubleSpinBox {
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 2px 4px;
+    background-color: #3a3a3a;
+    color: #eee;
+}
+
+QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #4caf50;
+}
+
+/* =======================
+   QStackedWidget
+======================= */
+QStackedWidget {
+    background-color: #2e2e2e;
+    border-radius: 6px;
+}
+
+/* =======================
+   QGraphicsView
+======================= */
+QGraphicsView {
+    background-color: #1e1e1e;
+    border: 1px solid #555;
+    border-radius: 4px;
+}
+
+/* =======================
+   QMessageBox
+======================= */
+QMessageBox {
+    background-color: #333;
+    border: 1px solid #555;
+}
+
+QMessageBox QLabel {
+    color: #eee;
+}
+
+QMessageBox QPushButton {
+    background-color: #4caf50;
+    color: white;
+    border-radius: 5px;
+    padding: 4px 10px;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #45a049;
+}
+
+/* =======================
+   QScrollBar
+======================= */
+QScrollBar:vertical {
+    background: #2b2b2b;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #555;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #777;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
